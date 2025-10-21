@@ -1,0 +1,23 @@
+programa
+{
+	
+	funcao inicio()
+	{
+		inteiro vet[10]={2,5,1,3,4,9,7,8,10,6}
+		
+
+		para (inteiro i=0;i<10;i++){
+			para (inteiro x=0;x<9-i;x++){
+				se (vet[x] < vet[x+1]){
+					inteiro troca = vet[x]
+					vet[x]=vet[x+1]
+					vet[x+1]=troca
+				}
+			}
+			
+		}
+		para (inteiro i=0;i<10;i++){
+		escreva(vet[i], "  ")
+		}
+	}
+}
